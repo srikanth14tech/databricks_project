@@ -15,3 +15,11 @@ GROUP BY ProductName
 """)
 
 gold_df.write.mode("overwrite").saveAsTable("my_data.gold.stock_report_summary")
+
+# COMMAND ----------
+
+print(var)
+
+# COMMAND ----------
+
+
